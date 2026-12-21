@@ -83,7 +83,7 @@ Numbers are checked and refreshed by hand as I ship.
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://kanishk-saini-007.github.io/AttendX/">AttendX</a></h3>
-<p>Attendance planner. Set your required percentage, log classes and see how many you can skip or must attend.</p>
+<p>Attendance planner. Set your required percentage, give a lab its own target if it needs more, log classes and see how many you can skip or must attend.</p>
 <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"></p>
 <p><a href="https://kanishk-saini-007.github.io/AttendX/"><b>Live demo</b></a> &nbsp;|&nbsp; <a href="https://github.com/Kanishk-Saini-007/AttendX">View repo</a></p>
 </td>
